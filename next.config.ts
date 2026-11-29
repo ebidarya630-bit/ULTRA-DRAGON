@@ -1,9 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  // GitHub Pages serves this project from /ULTRA-DRAGON rather than the domain root.
+  // The custom domain serves the site from the domain root.
   output: "export",
-  basePath: "/ULTRA-DRAGON",
   trailingSlash: true,
   images: {
     unoptimized: true,
